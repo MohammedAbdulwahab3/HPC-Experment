@@ -1,0 +1,39 @@
+# Compiled executables
+fashion_mnist_instrumented
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Results directory (generated at runtime)
+results/*
+!results/.gitkeep
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Large data files (optional - uncomment if needed)
+# data/train/train.csv
+# data/test/test.csv
